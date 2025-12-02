@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulator Total Belanja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Kalkulator Total Belanja</h1>
+    
+      <img id="foto" src="kameja.jpg" width="150" />
+    
+    <form id="formkopi">
+      <label for="">Harga Barang (Rp)</label>
+      <input type="number" name="" id="harga" value="150000"/>
+      <br><br>
+      
+      <label>Juamlah Pesanan</label>
+      <input type="number" name="" id="jumlah" placeholder="Masukan jumlah">
+      <br><br>
+      
+      <label>Diskon (%)</label>
+      <input type="number" name="" id="diskon" value="5" />
+      <br><br>
+      
+      <button type="button" onclick="hitung()">Hitung Total</button>
+        <button type="submit" onblur="reset()">reset</button>
+    </form>
+
+    <h3 id="hasil"></h3>
+    
+      <a href="./Program Perhitungan.html">Back</a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

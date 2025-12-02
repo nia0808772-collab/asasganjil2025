@@ -1,0 +1,82 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Kalkulator BMI</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 30px;
+    }
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h2 {
+        margin-bottom: 20px;
+    }
+
+    select, input {
+        width: 200px;
+        padding: 10px;
+        margin: 8px 0;
+        font-size: 16px;
+    }
+
+    button {
+        width: 120px;
+        padding: 10px;
+        margin: 10px;
+        font-size: 16px;
+        background: #555;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        opacity: 0.8;
+    }
+
+    #hasil {
+        margin-top: 20px;
+        font-size: 18px;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+  <h2>Kalkulator BMI</h2>
+
+<!-- Pilih Jenis Kelamin -->
+<select id="gender">
+    <option value="Laki-laki">Laki-laki</option>
+    <option value="Perempuan">Perempuan</option>
+</select>
+<br>
+
+<!-- Input Tinggi -->
+<input type="number" id="tinggi" placeholder="Tinggi (cm)"></input>
+<br>
+
+<!-- Input Berat -->
+<input type="number" id="berat" placeholder="Berat (kg)"></input><br>
+
+<!-- Tombol -->
+<button onclick="hitungBMI()">Hitung BMI</button>
+ <br>
+<h3 id="hasil"></h3>
+
+<a href="./Program Perhitungan.html">Back</a>
+</div>
+  <script src="script1.js"></script>
+</body>
+</html>
